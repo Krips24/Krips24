@@ -1,82 +1,96 @@
-# Hi there! I'm Krapansh👋 
+<!-- Krapansh Shrivastava · GitHub profile README -->
+<div align="center">
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/76674591/193411913-1e70d4db-3298-45cd-b21b-4cd357f78287.gif"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:eff6ff,45:bfdbfe,100:3b82f6&text=Krapansh%20Shrivastava&fontColor=1e3a8a&fontSize=42&fontAlignY=38&desc=Cloud%20Engineer%20%7C%20AWS%20Solutions%20Architect%20Associate&descAlignY=59&descSize=17&animation=fadeIn" width="100%" alt="Krapansh Shrivastava — Cloud Engineer" />
 
-Welcome to my GitHub profile! I'm an Electronics student with a keen interest in exploring the fascinating realms of Full Stack Web Development and Data Structures and Algorithms (DSA).
-<br> 
+### Building software that scales. Designing infrastructure that lasts.
 
-Feel free to check out my repositories and contributions. You can also connect with me on [Instagram](https://www.instagram.com/_rogerkrips24/) and [LinkedIn](https://www.linkedin.com/in/krapanshshrivastava/).
+Cloud Engineer at **IITI DRISHTI CPS FOUNDATION** · **3 years** in software engineering  
+From full-stack MERN development to cloud architecture, infrastructure automation, and secure systems.
 
-## About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=flat-square&logo=vercel&logoColor=white)](https://krapansh-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krapanshshrivastava/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:krapansh.work@gmail.com)
 
-- 🎓 Electronics student
-- 💡 Interested in Web-Development, DSA, problem-solving, and algorithmic thinking
-- 🌱 Currently learning and improving my DSA skills
-- 🚀 Actively seeking opportunities to contribute to open-source projects
+</div>
 
-## Tech Stack
+<br />
 
-<p align="left"> 
+## About me
 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a>
-  </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="41" height="41"/>
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="41" height="41"/>
-  </a> 
-  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-plain.svg" alt="bootstrap" width="40" height="35"/>
-  </a> 
-   <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-original.svg" alt="bootstrap" width="40" height="34"/>
-  </a> 
-  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-original.svg" alt="bootstrap" width="40" height="34"/>
-  </a> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/git/git-original.svg" alt="Git" width="39" height="39">
-   <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original-wordmark.svg" alt="bootstrap" width="36" height="36"/>
-  </a> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/npm/npm-original-wordmark.svg" alt="npm" width="41" height="41">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/vscode/vscode-original.svg" alt="VSCode" width="38" height="38">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/canva/canva-original.svg" alt="Canva" width="38" height="38">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/mongodb/mongodb-original.svg" alt="Canva" width="38" height="38">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/mysql/mysql-original.svg" alt="Canva" width="38" height="38">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/figma/figma-original.svg" alt="Canva" width="38" height="38">
-    
+I began my engineering journey building end-to-end applications with the **MERN stack**. Today, I bring that application-first perspective to **AWS cloud infrastructure**, with a focus on scalability, reliability, security, and maintainability.
 
+I'm an **AWS Certified Solutions Architect – Associate**, working across backend engineering, distributed systems, infrastructure as code, and cloud-native development. I enjoy understanding not just *how to deploy a system*, but *why its architecture works*.
 
+> **My approach:** Build thoughtfully. Automate repeatably. Secure by design.
 
-  
-  
-</p>
+<br />
 
+## What I work with
 
-## Connect with Me
+<table>
+<tr><td width="30%"><strong>Cloud & architecture</strong></td><td>AWS · EC2 · VPC · S3 · IAM · Lambda · CloudWatch · Cloud networking · System design</td></tr>
+<tr><td><strong>Infrastructure & DevOps</strong></td><td>Terraform · Docker · Kubernetes · GitHub Actions · Infrastructure as Code</td></tr>
+<tr><td><strong>Applications & APIs</strong></td><td>Next.js · Node.js · JavaScript / TypeScript · REST APIs · Full-stack development</td></tr>
+<tr><td><strong>Data</strong></td><td>MongoDB · Application data modeling</td></tr>
+</table>
 
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/krapanshshrivastava/)
-- Portfolio: [Portfolio Website](https://krapansh-portfolio.vercel.app/)
-- Email: krapansh.work@gmailcom
+<sub>Core focus: AWS cloud architecture, Terraform, and Next.js. Other technologies reflect my broader working stack.</sub>
 
-## Github Stats:
+<br />
 
+## Selected work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Krips24&show_icons=true&theme=radical" width="49%" alt="GitHub Stats">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Krips24&theme=radical" width="49%" alt="GitHub Streak">
-</p>
+### ☁️ [AWS Terraform Infrastructure](https://github.com/Krips24/AWS-Terraform-Infrastructure)
 
+**Production-style AWS infrastructure provisioned with Terraform.** A practical exploration of secure, reviewable, repeatable cloud foundations.
 
-## Let's Connect
+- **Networking:** VPC architecture across two Availability Zones, with public and private subnets.
+- **Access:** EC2 managed through AWS Systems Manager, without inbound SSH access.
+- **Security:** Dedicated IAM role, IMDSv2 enforcement, and encrypted EBS storage.
+- **Observability:** VPC Flow Logs delivered to CloudWatch, with KMS encryption and configured retention.
+- **Infrastructure workflow:** Terraform remote state and automated validation/security checks.
 
-I'm always excited to connect with fellow developers, collaborate on projects, and learn from each other. Feel free to reach out to me through any of the social links provided above. Let's grow together in the world of DSA and beyond!
+**Stack:** `AWS` `Terraform` `VPC` `EC2` `IAM` `SSM` `CloudWatch` `KMS` `GitHub Actions`
 
-Happy coding! 🚀
+[**Explore the architecture and implementation →**](https://github.com/Krips24/AWS-Terraform-Infrastructure)
+
+<sub>Architecture note: The network spans two Availability Zones; the current compute deployment uses a single EC2 instance and is not application-level highly available.</sub>
+
+<br />
+
+### What's next
+
+I'm continuing to build and document cloud-focused projects, with an emphasis on practical infrastructure design, secure deployments, and reliable application systems. More projects are coming soon.
+
+<br />
+
+## Credentials
+
+**AWS Certified Solutions Architect – Associate**  
+Cloud architecture · Security · Resilience · Performance · Cost-aware design
+
+<br />
+
+## Beyond the infrastructure
+
+I still love building products end to end. My background in full-stack development helps me connect the needs of an application with the infrastructure, deployment workflows, and operational decisions behind it.
+
+- [Personal portfolio →](https://krapansh-portfolio.vercel.app/)
+- [Freelance portfolio →](https://krapansh4freelance.vercel.app/)
+
+<br />
+
+## Let's connect
+
+I'm always happy to connect about **cloud engineering, system design, full-stack products, and interesting collaborations**.
+
+[LinkedIn](https://www.linkedin.com/in/krapanshshrivastava/) · [X](https://x.com/KrapanshS98944) · [Email](mailto:krapansh.work@gmail.com) · [GitHub](https://github.com/Krips24)
+
+<div align="center">
+<br />
+<sub>Designed with clarity. Built with curiosity. ☁️</sub>
+<br /><br />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=85&color=0:eff6ff,45:bfdbfe,100:3b82f6" width="100%" alt="Blue wave footer" />
+</div>
+
